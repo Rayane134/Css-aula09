@@ -1,0 +1,128 @@
+html {
+  font-size: 100%;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+h2 {
+  font-size: 1.5rem;
+}
+
+h3 {
+  font-size: 1.125rem;
+}
+
+.apresentacao {
+  font-size: 1.125rem;
+}
+
+.metadados {
+  font: italic 400 .875rem/1.4 Arial, sans-serif;
+  font-weight: 700;
+}
+
+.cabecalho {
+  text-align: center;
+}
+
+.resumo {
+  text-align: start;
+  text-indent: 1.5em;
+}
+
+.identificacao {
+  text-transform: uppercase;
+  letter-spacing: .08em;
+}
+
+.experimento-espacos {
+  word-spacing: .25em;
+}
+
+a {
+  text-decoration: underline;
+}
+
+.codigo-longo {
+  overflow-wrap: anywhere;
+}
+
+.titulo-curto {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.amostra-tipo {
+  display: inline-block;
+}
+
+nav a {
+  display: inline-block;
+  margin: .25rem;
+  padding: .5rem;
+}
+
+.selo {
+  display: inline-block;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.segunda {
+  display: none;
+}
+
+h1 {
+  text-shadow: 1px 2px 2px rgb(23 40 59 / 16%);
+}
+
+.atividade {
+  box-shadow: 0 4px 12px 0 rgb(23 40 59 / 18%);
+}
+
+.sombra-interna {
+  box-shadow: inset 0 2px 5px rgb(23 40 59 / 20%);
+}
+
+.sombra-multipla {
+  box-shadow:
+    0 1px 3px rgb(23 40 59 / 16%),
+    0 8px 20px rgb(23 40 59 / 10%);
+}
+
+.cartao:first-child {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.amostra-titulo {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* 1.HIERARQUIA */
+
+/* Deixa os metatados em negrito, sem alterar o tamanho, o estilo itálico ou a altura da linha. */
+
+/* 2.ETIQUETA */
+
+/* Transforme as palavras dos selos em letras maiúsculas e aumenta um pouquinho o espaço entre as letras. */
+
+/* 3.CARTÃO EM DESTAQUE */
+
+/* Destaque apenas o primeiro cartão com uma sombra discreta, diferenciando-o dos demais sem atrapalhar a leitura. */
+
+/* 4. DECISÃO JUSTIFICADA */
+
+/* Adiciona reticências ao título quando ele ultrapassar o espaço disponível evitando que o texto quebre. */
